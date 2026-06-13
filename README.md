@@ -2,6 +2,11 @@
 
 Sistema moderno de gerenciamento de tempo e tarefas com interface elegante e escura.
 
+<img width="1915" height="847" alt="image" src="https://github.com/user-attachments/assets/2111f9b1-5f77-4bdc-a6ec-e28eab8a62ff" />
+<img width="678" height="786" alt="image" src="https://github.com/user-attachments/assets/29a50409-80aa-4c31-9b62-717181788f9d" />
+
+
+
 ## Stack
 
 - React + TypeScript
